@@ -75,6 +75,10 @@
   "lastmod": "2026-11-12T19:28:38+01:00",
   "sha256": "8638745bc45f5a6728a04a143f15bbe482c0b4e24b3650cb9ebb6a9641959d90"
  },
+ "dierenarts-tarieven-telefonisch-ai-telefonist": {
+  "lastmod": "2026-12-30T06:19:06+00:00",
+  "sha256": "901871371e1088b45843c5bf23bad9018e4687fdcca2060e2ecd28898062355c"
+ },
  "dierenarts-vindbaar-chatgpt-ai-search": {
   "lastmod": "2026-11-15T16:15:01+01:00",
   "sha256": "018822ad1151ffc5eec169d498da81b04bd69dc9c6ea6a32ea21a48654222797"
@@ -83,8 +87,12 @@
   "lastmod": "2026-11-15T15:58:13+01:00",
   "sha256": "ca292d315107cd5a585229ae3d766f5d6f685c3807229d5236b33185ac11310a"
  },
+ "dierenarts-website-teampagina-vertrouwen": {
+  "lastmod": "2026-12-30T06:19:06+00:00",
+  "sha256": "05d8d2692c1e470c1adf922a9c3246d9d83a372ec213ed129dcd76302d707d3c"
+ },
  "dierenartsai-vs-personeel": {
-  "lastmod": "2026-12-28T02:45:46+00:00",
+  "lastmod": "2026-12-28T03:45:52+01:00",
   "sha256": "06f9c7c97b899a39a9d15920f293693e4c3cc18612e1c363f8c16fbdeecf2ec9"
  },
  "dierenartsassistente-vacature-social-media-werven": {

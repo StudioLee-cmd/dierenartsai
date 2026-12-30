@@ -1,0 +1,18 @@
+{
+  "dierenarts-tarieven-telefonisch-ai-telefonist": {
+    "cover": "left",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
+  },
+  "dierenarts-website-teampagina-vertrouwen": {
+    "cover": "last",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
+  }
+}
