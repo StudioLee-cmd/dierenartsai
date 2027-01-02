@@ -15,7 +15,7 @@ export const footerDetails: {
     address: string;
     legalName: string;
 } = {
-    subheading: "Focus op de reparaties, wij op de rest. Wij regelen je telefoontjes, planning en marketing, zodat jij kunt doen waar je goed in bent.",
+    subheading: "Focus op je patiënten, wij op de rest. Wij regelen je telefoontjes, planning en marketing, zodat jij kunt doen waar je goed in bent.",
     services: [
         { text: "Chatbot voor Dierenartsen", url: "/chatbot" },
         { text: "Voice AI voor Dierenartsen", url: "/voice-ai" },

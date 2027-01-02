@@ -117,12 +117,12 @@ const Hero: React.FC = () => {
 
                         <RotatingText
                             texts={[
-                                'Meer Reparaties 🔧',
+                                'Meer afspraken 🐾',
                                 'Alles-in-1 Systeem ✨',
                                 'Nooit Meer Gemiste Oproepen 📞',
-                                'Professionele Offertes 📋',
+                                'Duidelijke afspraakbevestigingen 📋',
                                 'Ondernemen Zonder Zorgen 🚀',
-                                'Werkplaats in je Broekzak 📱',
+                                'Je praktijk in je broekzak 📱',
                                 'Jouw AI Receptioniste 🤖',
                                 'Administratie op Orde 📂',
                                 'Geen Gedoe Met Facturen 🧾',
@@ -130,7 +130,7 @@ const Hero: React.FC = () => {
                                 'Meer Vrijheid, Minder Stress 🧘',
                                 'Klanten & AI in 1 Systeem 🤝',
                                 'Volgeboekte Agenda 📈',
-                                'Snelle Service 🛠️',
+                                'Snel antwoord 💬',
                             ]}
                             mainClassName="px-2 sm:px-3 bg-[#0EA5E9] text-white overflow-hidden py-0.5 sm:py-1 justify-center rounded-lg shadow-md"
                             staggerFrom="last"
